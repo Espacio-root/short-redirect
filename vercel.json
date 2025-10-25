@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://realtime-chat-app-one-topaz.vercel.app/$1",
+      "permanent": true
+    }
+  ]
+}
